@@ -1,0 +1,6 @@
+{
+  "name": "AI Video Education for Kids",
+  "description": "Nền tảng AI tạo video giáo dục và giải trí an toàn, sinh động cho trẻ em từ 3 đến 10 tuổi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
